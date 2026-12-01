@@ -1,0 +1,8 @@
+{
+  "name": "external-orders-service",
+  "version": "1.0.0",
+  "description": "Demo external order service for the Creatio virtual objects example",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
