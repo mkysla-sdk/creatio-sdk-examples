@@ -24,7 +24,7 @@ function seed() {
     orders.push({
       id: crypto.randomUUID(),
       number: nextNumber(),
-      name: `${n} #${i + 1}`,
+      name: n,
       amount: (i + 1) * 250,
       orderDate: `2026-01-${String(i + 10).padStart(2, "0")}T00:00:00`,
       notes: `Seed order ${i + 1}`,
